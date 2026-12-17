@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08110e">
+  <meta name="description" content="Christmas Wonderland — สัมผัสมนตร์เสน่ห์แห่งเทศกาลคริสต์มาส">
+  <title>Christmas Wonderland | A Winter Celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Christmas Wonderland home">
+      <span class="brand-mark">✦</span><span>CHRISTMAS <i>WONDERLAND</i></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#home">หน้าหลัก</a>
+      <a class="nav-link" href="#story">ประวัติ</a>
+      <a class="nav-link" href="#facts">เกร็ดความรู้</a>
+      <a class="nav-link" href="#quiz">เกมคริสต์มาส</a>
+      <a class="nav-link" href="#share">แชร์เว็บไซต์</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> THE MOST WONDERFUL TIME OF THE YEAR <span></span></p>
+        <h1>A Magical<br><em>Christmas</em></h1>
+        <p class="hero-thai">ค่ำคืนแห่งแสงไฟ ความอบอุ่น และมนตร์เสน่ห์ที่ไม่มีวันจางหาย</p>
+        <a class="gold-button" href="#story">ค้นพบมนตร์เสน่ห์ <span>↗</span></a>
+      </div>
+      <div class="hero-bottom"><span>EST. EVERY DECEMBER</span><span class="scroll-cue">SCROLL TO EXPLORE ↓</span><span>JOY · PEACE · WONDER</span></div>
+      <div class="hero-ornament ornament-left">✧</div><div class="hero-ornament ornament-right">✧</div>
+    </section>
+
+    <section class="intro section" id="story">
+      <div class="section-kicker">01 / THE STORY</div>
+      <div class="intro-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A TIMELESS TRADITION</p>
+          <h2>เรื่องราวของ<br><em>วันคริสต์มาส</em></h2>
+          <div class="gold-line"></div>
+        </div>
+        <div class="intro-copy reveal">
+          <p class="lead">คริสต์มาสคือเทศกาลแห่งความสุข การแบ่งปัน และการส่งต่อความรัก</p>
+          <p>วันคริสต์มาสตรงกับวันที่ 25 ธันวาคมของทุกปี เป็นวันที่ชาวคริสต์ระลึกถึงการประสูติของพระเยซูคริสต์ และยังเป็นช่วงเวลาแห่งการพบปะครอบครัว มอบของขวัญ ตกแต่งบ้าน และแบ่งปันความปรารถนาดีให้แก่กัน</p>
+          <p>ตลอดหลายศตวรรษที่ผ่านมา ธรรมเนียมต่าง ๆ ได้หลอมรวมเป็นบรรยากาศเฉพาะตัว ทั้งต้นคริสต์มาส แสงเทียน เพลงประจำเทศกาล และซานตาคลอส</p>
+        </div>
+      </div>
+      <div class="story-strip">
+        <div class="story-photo"></div>
+        <div class="story-caption"><span>THE SPIRIT OF CHRISTMAS</span><p>“ความมหัศจรรย์ที่แท้จริง คือการทำให้ใครสักคนยิ้มได้”</p></div>
+      </div>
+    </section>
+
+    <section class="facts section" id="facts">
+      <div class="section-kicker">02 / LITTLE WONDERS</div>
+      <div class="center-heading reveal"><p class="eyebrow">DID YOU KNOW?</p><h2>เกร็ดเล็ก ๆ <em>ที่น่ารู้</em></h2><p>รายละเอียดเล็กน้อยที่ทำให้เทศกาลนี้พิเศษยิ่งขึ้น</p></div>
+      <div class="fact-grid">
+        <article class="fact-card reveal"><span class="fact-number">01</span><div class="fact-icon">🎄</div><h3>ต้นคริสต์มาส</h3><p>ต้นไม้เขียวชอุ่มเป็นสัญลักษณ์ของชีวิตและความหวัง นิยมนำมาตกแต่งด้วยไฟและเครื่องประดับ</p></article>
+        <article class="fact-card reveal"><span class="fact-number">02</span><div class="fact-icon">🎅</div><h3>ซานตาคลอส</h3><p>มีแรงบันดาลใจส่วนหนึ่งจากนักบุญนิโคลัส ผู้มีชื่อเสียงด้านความเมตตาและการให้</p></article>
+        <article class="fact-card reveal"><span class="fact-number">03</span><div class="fact-icon">⭐</div><h3>ดาวบนยอดต้นไม้</h3><p>มักสื่อถึงดาวแห่งเบธเลเฮม ซึ่งปรากฏในเรื่องราวการประสูติของพระเยซู</p></article>
+        <article class="fact-card reveal"><span class="fact-number">04</span><div class="fact-icon">🎁</div><h3>การมอบของขวัญ</h3><p>เป็นธรรมเนียมที่สื่อถึงน้ำใจ ความรัก และความปรารถนาดีที่มีให้แก่กัน</p></article>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="quote-stars">✧　✦　✧</div>
+      <blockquote>“Christmas isn’t a season.<br>It’s a feeling.”</blockquote>
+      <p>LET THE SEASON FILL YOUR HEART WITH LIGHT</p>
+    </section>
+
+    <section class="quiz-section section" id="quiz">
+      <div class="section-kicker">03 / CHRISTMAS CHALLENGE</div>
+      <div class="quiz-wrap reveal">
+        <div class="quiz-intro"><p class="eyebrow">A LITTLE FESTIVE GAME</p><h2>คุณรู้จักคริสต์มาส<br><em>ดีแค่ไหน?</em></h2><p>ตอบคำถาม 5 ข้อ แล้วมาดูคะแนนของคุณกัน</p><div class="quiz-decoration">❄</div></div>
+        <div class="quiz-panel">
+          <div class="quiz-top"><span id="questionCount">QUESTION 01 / 05</span><span id="scoreLabel">SCORE 0</span></div>
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          <h3 id="questionText">วันคริสต์มาสตรงกับวันที่เท่าไร?</h3>
+          <div class="answers" id="answers"></div>
+          <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+          <button class="gold-button quiz-next" id="nextQuestion" disabled>คำถามถัดไป <span>→</span></button>
+          <div class="quiz-result" id="quizResult" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="share-section section" id="share">
+      <div class="section-kicker">04 / SPREAD THE JOY</div>
+      <div class="share-card reveal">
+        <div class="share-copy"><p class="eyebrow">SHARE THE MAGIC</p><h2>ส่งต่อความสุข<br><em>ให้คนที่คุณรัก</em></h2><p>สแกน QR Code เพื่อเปิดเว็บไซต์นี้ หรือแชร์ลิงก์ให้เพื่อนและครอบครัว</p><button class="outline-button" id="shareButton">แชร์เว็บไซต์ ↗</button><p class="share-url" id="siteUrl"></p></div>
+        <div class="qr-frame"><div class="qr-corner top-left"></div><div class="qr-corner top-right"></div><div class="qr-corner bottom-left"></div><img id="qrImage" alt="QR Code สำหรับเปิดเว็บไซต์"><div class="qr-caption">SCAN TO DISCOVER THE MAGIC</div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#home">✦ CHRISTMAS WONDERLAND ✦</a><p>MADE WITH <span>♥</span> AND A LITTLE CHRISTMAS MAGIC</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
